@@ -1,0 +1,15 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class UserToken extends Model
+{
+    protected $table= "ws_user_token";
+    protected $fillable = [
+        'token',
+        'user_id',
+        'valido_ate'
+    ];
+}
